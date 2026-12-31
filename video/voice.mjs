@@ -4,6 +4,7 @@
  *   node video/voice.mjs --elevenlabs        your ElevenLabs voice
  *   node video/voice.mjs --elevenlabs --voice "Name or id" --model eleven_v3
  *   node video/voice.mjs --elevenlabs --only dog2,maple3     re-record just those
+ *   node video/voice.mjs --take file.mp3     one recording of the whole script (see align.mjs)
  *
  * The ElevenLabs key is typed at a hidden prompt (or read from
  * ELEVENLABS_API_KEY) and is never written to disk or printed.
@@ -13,17 +14,19 @@ import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline';
 import { execFileSync } from 'node:child_process';
+import { align } from './align.mjs';
 
 const args = process.argv.slice(2);
 const opt = (n) => { const i = args.indexOf(`--${n}`); return i < 0 ? null : args[i + 1]; };
 const eleven = args.includes('--elevenlabs');
+const take = opt('take');
 const only = opt('only')?.split(',');
 const out = path.resolve('dist/video/voice');
 fs.mkdirSync(out, { recursive: true });
 const { lines } = JSON.parse(fs.readFileSync('video/script.json', 'utf8'));
 const jsonFile = path.join(out, 'timing.json');
 const old = fs.existsSync(jsonFile) ? JSON.parse(fs.readFileSync(jsonFile, 'utf8')) : { lines: {} };
-const source = eleven ? 'elevenlabs' : 'temporary';
+const source = take ? 'recorded' : eleven ? 'elevenlabs' : 'temporary';
 if (only && old.source !== source) throw new Error('--only needs an earlier full run with the same voice, or the film would mix two voices.');
 const timing = { source, lines: only ? old.lines : {} };
 
@@ -74,7 +77,9 @@ async function pickVoice(key) {
 }
 
 const todo = lines.filter((l) => !only || only.includes(l.id));
-if (!eleven) {
+if (take) {
+  timing.lines = align(take, lines, out);
+} else if (!eleven) {
   for (const l of todo) timing.lines[l.id] = temporary(l);
 } else {
   const key = await askKey();

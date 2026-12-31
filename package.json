@@ -50,6 +50,7 @@
     "words": "./.venv/bin/python scripts/words.py",
     "film:make": "./.venv/bin/python video/maple.py && node video/render.mjs && ./.venv/bin/python video/sound.py",
     "film": "node video/voice.mjs && npm run film:make",
+    "film:take": "node video/voice.mjs --take dist/video/takes/pilot-2.mp3 && npm run film:make",
     "film:voice": "node video/voice.mjs --elevenlabs && npm run film:make"
   },
   "devDependencies": {

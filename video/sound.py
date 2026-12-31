@@ -122,7 +122,7 @@ wavfile.write(D / 'mix.wav', R, (np.tanh(mix * .95) * 32767).astype(np.int16))
 db = lambda x: round(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9), 1)
 print('  rms dB — voice while speaking', db(voice[loud]), '· music under it', db((music * .62 * duck[:, None])[loud]), '· effects', db(fx * 1.3), '· peak', round(float(np.abs(mix).max()), 2))
 
-name = 'while-were-here-pilot' + ('' if tl['source'] == 'elevenlabs' else '-temp-voice')
+name = 'while-were-here-pilot' + ('-temp-voice' if tl['source'] == 'temporary' else '')
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', D / 'picture.mp4', '-i', D / 'mix.wav', '-i', D / 'captions.srt',
                 '-map', '0:v', '-map', '1:a', '-map', '2:s', '-c:v', 'copy', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000',
                 '-c:a', 'aac', '-b:a', '256k', '-c:s', 'mov_text', '-metadata:s:s:0', 'language=eng', '-movflags', '+faststart', D / f'{name}.mp4'], check=True)

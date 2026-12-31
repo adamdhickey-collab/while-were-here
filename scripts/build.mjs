@@ -1019,6 +1019,7 @@ export async function build() {
     const covers = [on.includes(0) && 'front cover', on.includes(leaves.length - 1) && 'back cover'].filter(Boolean);
     return [...covers, ...(inner.length ? [`pages ${inner.join(', ')}`] : [])].join('; ');
   };
+  body = body.replace(L.AI_PAGE_MARKER, leaves.findIndex((h) => h.includes(L.AI_MARKER)));
   body = body.replace(L.AI_MARKER, `
     <h2 class="sources__head sources__head--next">Made with AI</h2>
     <ul class="imprint__credits">

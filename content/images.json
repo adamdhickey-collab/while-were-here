@@ -126,8 +126,7 @@
       "status": "generated",
       "selection": "—",
       "revision": "CORRECTED AGAIN 31 Dec 2026 by scripts/resun.py: the solar diagram drew its sun 59 degrees above the horizon beside ALTITUDE 35.0. The sun now sits at 35.0, the arc is measured from the horizon, and the azimuth arrow and its label read 216.7. — earlier note follows. Specimen color moss #68735B on the key lines and the label chip. The overlay must be drafted, not sketched — real angles, real units. It should take a beat before the reader realises the diagram is serious. CORRECTED 29 Aug 2026, in the pixels rather than by regeneration. The plate now prints LAT 44.9778 N, LON 93.2650 W, DATE 01 / 10, TIME 15:00, ALTITUDE 35.0, AZIMUTH 216.8, and the specimen card reads ORIENTATION: 217 and DATE: 01/ 10. The finding of 24 Aug 2026 stood: the ARTWORK IS RIGHT — a 1180 x 2018 mm patch through a 1180 x 1420 mm aperture is what a 35.1-degree sun produces — and only the printed text disagreed with it, so regenerating the image to fix six values would have thrown away a correct drawing to correct its captions. scripts/resurvey.py instead inpainted the wrong glyphs out and transplanted the right digits from elsewhere on the same plate — no type from outside the image — scaled to each line's digit height, seated on each line's baseline, and calibrated to each line's own ink darkness against the local ground; the farthest transplant lands within 13 percent of its neighbours' stroke depth. 24 glyph cells changed in 14 regions, 14,411 px, 0.09 percent of the plate; nothing drawn moved. The card's DATE also read 21/ 06 — a seventh wrong value the 24 Aug note did not list — and was corrected with the rest, because a card disagreeing with the block above it would have been a new fault of exactly the old kind. ORIENTATION took 217 rather than SW because 217 is checkable against the AZIMUTH the plate prints and SW is not. The old numbers, for the record: LAT 45.4167 N, LON 75.7000 W (Ottawa), DATE 21 / 06, ALTITUDE 61.2, AZIMUTH 212.7, ORIENTATION: 1180 (the window width, not a bearing).",
-      "composite": true,
-      "aiLabel": true
+      "composite": true
     },
     {
       "id": "ordinary-days-01b-tabletop-object",
@@ -144,8 +143,7 @@
       "status": "generated",
       "selection": "—",
       "revision": "Specimen color moss #68735B. Handwriting only in the annotations; the form itself is printed. No legible paragraph text.",
-      "composite": true,
-      "aiLabel": true
+      "composite": true
     },
     {
       "id": "ordinary-days-01c-lake-quiet",
@@ -554,8 +552,7 @@
       "status": "generated",
       "selection": "—",
       "revision": "Was `attention-01-window-reflection` until 21 Aug 2026; the id named the brief, not the picture. Subject rewritten 21 Aug 2026 to describe the picture that exists. The brief asked for a lit second-floor window at dusk carrying a street-tree reflection, with two figure-ground traces on one surface; the generator returned a daylight interior, it was placed anyway, and the manifest kept describing the brief for weeks — which meant the alt text told a screen reader about a window at dusk while the page showed a living room. Specimen color lake #3E6B87 and coral, equal weight — if one trace recedes the plate has failed.",
-      "composite": false,
-      "aiLabel": true
+      "composite": false
     },
     {
       "id": "attention-02-field-notes",
@@ -624,8 +621,7 @@
       "status": "generated",
       "selection": "—",
       "revision": "Specimen color lake #3E6B87. The three elements must be the same width and stacked, so the resemblance does the arguing. No caption points it out.",
-      "composite": true,
-      "aiLabel": true
+      "composite": true
     },
     {
       "id": "part-2-divider-branching",
@@ -642,8 +638,7 @@
       "target": "1024 × 1024 px (ChatGPT's largest for 1:1 — 85 dpi at 306 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. A screen print of a forest horizon was tried here and pulled. See content/plan/screen-print.md. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach.",
-      "aiLabel": true
+      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. A screen print of a forest horizon was tried here and pulled. See content/plan/screen-print.md. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach."
     },
     {
       "id": "systems-01-observation-hive",
@@ -759,8 +754,7 @@
       "status": "generated",
       "selection": "—",
       "revision": "Specimen color lake #3E6B87 on the sight-lines. The corner is surveyed with the seriousness of a battlefield plan. The label reading 'nothing in particular' is the only joke and it is not flagged. Reduced to 3000 px on 20 Aug 2026. It had been sized for a 600 mm crossover that does not exist — at the band's real 236 mm the old file resolved 969 dpi and the three together took 69 MB of the repository. 3000 px is 323 dpi at that width.",
-      "composite": true,
-      "aiLabel": true
+      "composite": true
     },
     {
       "id": "hand-01-marginalia-set",
@@ -1102,8 +1096,7 @@
       "composite": false,
       "origin": "generated",
       "target": "1024 × 1024 px (ChatGPT's largest for 1:1)",
-      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. Generated 21 Aug 2026 in place of a shot. Framed so the animal is unidentifiable — the real dog appears in real photographs elsewhere in the book, and a generated stand-in must not claim to be her. Face, eyes and markings stay out of frame. Replace with the real photograph whenever it is taken; the slot and framing rule are unchanged.",
-      "aiLabel": true
+      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. Generated 21 Aug 2026 in place of a shot. Framed so the animal is unidentifiable — the real dog appears in real photographs elsewhere in the book, and a generated stand-in must not claim to be her. Face, eyes and markings stay out of frame. Replace with the real photograph whenever it is taken; the slot and framing rule are unchanged."
     },
     {
       "id": "field-note-02-tag-code",
@@ -1121,8 +1114,7 @@
       "composite": false,
       "origin": "generated",
       "target": "1020 × 680 px (cropped to 3:2 from a square generation — 370 dpi at 70 mm)",
-      "revision": "Generated 21 Aug 2026 in place of a shot. The code must be plausible but unscannable — softened by wear and focus so no real payload exists. No name, no phone number, no legible characters anywhere. Replace with the real photograph whenever it is taken.",
-      "aiLabel": true
+      "revision": "Generated 21 Aug 2026 in place of a shot. The code must be plausible but unscannable — softened by wear and focus so no real payload exists. No name, no phone number, no legible characters anywhere. Replace with the real photograph whenever it is taken."
     },
     {
       "id": "field-note-03-street-and-dog",
@@ -1239,8 +1231,7 @@
       "target": "1024 × 1024 px (ChatGPT's largest for 1:1 — 85 dpi at 306 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach.",
-      "aiLabel": true
+      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach."
     },
     {
       "id": "intelligence-02-cards-table",
@@ -1257,8 +1248,7 @@
       "target": "1536 × 512 px (ChatGPT's largest for 3:1 — 165 dpi at 236 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target.",
-      "aiLabel": true
+      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target."
     },
     {
       "id": "intelligence-03-orb-web",
@@ -1347,8 +1337,7 @@
       "target": "1536 × 512 px (ChatGPT's largest for 3:1 — 165 dpi at 236 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target.",
-      "aiLabel": true
+      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target."
     },
     {
       "id": "privilege-03-unfinished-paragraph",
@@ -1382,8 +1371,7 @@
       "target": "1536 × 512 px (ChatGPT's largest for 3:1 — 165 dpi at 236 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target.",
-      "aiLabel": true
+      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target."
     },
     {
       "id": "privilege-05-dog-under-desk",
@@ -1400,8 +1388,7 @@
       "target": "1024 × 1536 px (ChatGPT's largest for 2:3 — 135 dpi at 192 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach.",
-      "aiLabel": true
+      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach."
     },
     {
       "id": "before-time-01-father-portrait",
@@ -1441,8 +1428,7 @@
       "target": "1536 × 512 px (ChatGPT's largest for 3:1 — 165 dpi at 236 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target.",
-      "aiLabel": true
+      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target."
     },
     {
       "id": "before-time-03-contact-sheet",
@@ -1476,8 +1462,7 @@
       "target": "1536 × 512 px (ChatGPT's largest for 3:1 — 165 dpi at 236 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target.",
-      "aiLabel": true
+      "revision": "Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach. Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target."
     },
     {
       "id": "before-time-05-artifact-array",
@@ -1494,8 +1479,7 @@
       "target": "1024 × 1536 px (ChatGPT's largest for 2:3 — 135 dpi at 192 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach.",
-      "aiLabel": true
+      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach."
     },
     {
       "id": "pilgrimage-01-worn-threshold",
@@ -1584,8 +1568,7 @@
       "target": "1024 × 1536 px (ChatGPT's largest for 2:3 — 135 dpi at 192 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. PLACED 23 Aug 2026, on the page the location record used to hold. Adam dropped Record 3, “Cities you have checked into” — 23 places, a location history — and the verso it owned would otherwise have gone bare. This plate replaces it, and the substitution is the argument rather than a patch: Meta's automatic log of where he had been, swapped for a credential stamped by hand at each stop. Its own concept line already said it — “the proof of a walk is a document nobody checks” — against a record that is checked continuously and by a company. 1024 × 1536, so it is placed at page size rather than full bleed. — earlier note follows. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach.",
-      "aiLabel": true
+      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. PLACED 23 Aug 2026, on the page the location record used to hold. Adam dropped Record 3, “Cities you have checked into” — 23 places, a location history — and the verso it owned would otherwise have gone bare. This plate replaces it, and the substitution is the argument rather than a patch: Meta's automatic log of where he had been, swapped for a credential stamped by hand at each stop. Its own concept line already said it — “the proof of a walk is a document nobody checks” — against a record that is checked continuously and by a company. 1024 × 1536, so it is placed at page size rather than full bleed. — earlier note follows. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach."
     },
     {
       "id": "here-01-dog-late-light",
@@ -1623,8 +1606,7 @@
       "target": "3000 × 1000 px (323 dpi at 236 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target. Reduced to 3000 px on 20 Aug 2026. It had been sized for a 600 mm crossover that does not exist — at the band's real 236 mm the old file resolved 969 dpi and the three together took 69 MB of the repository. 3000 px is 323 dpi at that width.",
-      "aiLabel": true
+      "revision": "Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target. Reduced to 3000 px on 20 Aug 2026. It had been sized for a 600 mm crossover that does not exist — at the band's real 236 mm the old file resolved 969 dpi and the three together took 69 MB of the repository. 3000 px is 323 dpi at that width."
     },
     {
       "id": "here-03-two-rooms",
@@ -1675,8 +1657,7 @@
       "target": "4000 × 6000 px",
       "status": "generated",
       "composite": false,
-      "revision": "A screen print of an empty room was tried here and pulled: a 4:3 separation cropped to 2:3 loses the window, which was the whole subject.",
-      "aiLabel": true
+      "revision": "A screen print of an empty room was tried here and pulled: a 4:3 separation cropped to 2:3 loses the window, which was the whole subject."
     },
     {
       "id": "specimen-01-komodo-tongue",

@@ -295,6 +295,7 @@ const creditLabel = (id) => id.split('-').slice(2).join(' ');
    the credits cannot say a thing the book does not contain. */
 export const CREDIT_MARKER = '<!--imprint-credits-->';
 export const AI_MARKER = '<!--imprint-ai-->';
+export const AI_PAGE_MARKER = '<!--ai-page-->';
 
 /* Sources, above the imprint on the same page. The book had no notes page and
    no bibliography: every number was inline-attributed in the prose or in a
@@ -407,7 +408,7 @@ export const sourceLine = (f) => {
 export const imprint = (bookData) => `
     <div class="imprint">
       <p class="imprint__line">© ${bookData.year || 2026} ${esc(bookData.author)}. All rights reserved.</p>
-      <p class="imprint__line">Photographs and diagrams by ${esc(bookData.author)} except as listed. Some pictures were made with AI, and they are listed at the back of the book.</p>
+      <p class="imprint__line">Photographs and diagrams by ${esc(bookData.author)} except as listed. Some pictures were made with AI. Every one is listed on page ${AI_PAGE_MARKER}.</p>
     </div>`;
 
 /* The back matter: sources on the recto facing Handed Over, credits on the leaf

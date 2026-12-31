@@ -67,10 +67,7 @@ export function figure(image, opts = {}) {
   const rel = path.join('images', KIND_DIR[image.kind] || 'photography', image.filename);
   const abs = path.join(root, 'public', rel);
   if (fs.existsSync(abs)) {
-    return `<div class="${classes}"><img src="${esc(rel)}" alt="${esc(image.subject)}">${
-      /* Set on every AI picture that is shown as a picture. The faint layers
-         behind text are listed on the credits page only. */
-      image.aiLabel ? '<span class="ai-label"><span>AI-generated</span></span>' : ''}</div>`;
+    return `<div class="${classes}"><img src="${esc(rel)}" alt="${esc(image.subject)}"></div>`;
   }
 
   return `<div class="${classes}">

@@ -1783,3 +1783,16 @@ depends on the title, which is still open.
 never woke" sounded, alone on a cover, as if the dog had died. Adam caught it. It
 is now "The dog follows the sun across the floor at about a meter an hour."
 Page 11 keeps the old line, where the next sentence says she is asleep.
+
+## No AI labels on the pictures — 31 Dec 2026
+
+Adam reviewed the labels in the book and found them distracting. They are gone
+from every page. The disclosure stays in two places: p. 2 says some pictures were
+made with AI and gives the page, and p. 100 lists every one, covers included.
+This replaces the two label decisions made earlier the same day.
+
+## The back cover's words start from its drawing — 31 Dec 2026
+
+Adam is keeping both current covers and wanted the back's text to belong to the
+seed and its circles. It now opens "Cut a seed open and the first leaves are
+already inside." This replaces the dog opening. The closing line stays.

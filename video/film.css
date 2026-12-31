@@ -1,0 +1,17 @@
+/* The film's own rules. Colors come from the book's tokens. */
+html, body { margin: 0 !important; padding: 0 !important; overflow: hidden; background: var(--paper) !important; }
+#stage { position: fixed; inset: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--paper); }
+.set { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.set > .page { position: absolute !important; top: 0; margin: 0 !important; box-shadow: none !important; overflow: hidden; backface-visibility: hidden; }
+.set img.plate-full { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Words wait in the book's caption gray (still AA on paper) and ink in as they are said. */
+.w { color: color-mix(in srgb, var(--ink) calc(var(--said, 0) * 100%), var(--ink-faint)); }
+.w.mark { background: linear-gradient(var(--mark), var(--mark)) no-repeat 0 78% / calc(var(--sweep, 0) * 100%) 42%; --mark: color-mix(in srgb, var(--rust) 34%, transparent); }
+
+.light, .dusk, .breath, .ruler { position: absolute; inset: 0; pointer-events: none; }
+.light { mix-blend-mode: soft-light; }
+.dusk { background: var(--charcoal); mix-blend-mode: multiply; }
+.breath { background-size: 100% 100%; -webkit-mask: radial-gradient(ellipse 15% 9% at 55% 64.5%, #000 45%, transparent 100%); transform-origin: 55% 71%; }
+.ruler path { fill: none; stroke: var(--paper-pale); stroke-width: 3; stroke-linecap: round; }
+#contours path { fill: none; stroke: var(--ink); stroke-dasharray: 1; }

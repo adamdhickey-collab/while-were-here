@@ -1,0 +1,26 @@
+{
+  "$comment": "The pilot's narration, in order. `before` is the silence in seconds ahead of a line. The words are the book's own; if an essay changes, change them here too (film.js refuses to run when a line it highlights is no longer on the page).",
+  "tail": 6,
+  "lines": [
+    {"id": "title",     "before": 4.5, "text": "While We’re Here."},
+    {"id": "subtitle",  "before": 2.6, "text": "Small essays on attention, time, and being alive."},
+    {"id": "note1",     "before": 7.0, "text": "These are small essays about being alive, written mostly on foot."},
+    {"id": "note2",     "before": 0.9, "text": "They aren’t attempts to win an argument. I have gotten steadily less interested in being right and steadily more interested in noticing things, which is a poor strategy for winning discussions and a good one for most of the rest of it."},
+    {"id": "note3",     "before": 1.0, "text": "Mostly I wanted to know one thing."},
+    {"id": "note4",     "before": 0.7, "text": "How much is going on in a familiar room, or on a walk I have taken a thousand times, that I have simply stopped being able to see?"},
+    {"id": "note5",     "before": 1.6, "text": "You can read this from the beginning. You can also open it anywhere, read four pages, and put it down. It was built to survive both."},
+    {"id": "part",      "before": 5.5, "text": "Look Again."},
+    {"id": "statement", "before": 2.8, "text": "Nothing in this part is unfamiliar. That is the whole of the difficulty."},
+    {"id": "essay",     "before": 4.4, "text": "Most of Life Is a Tuesday."},
+    {"id": "dog1",      "before": 2.4, "text": "The dog moved twice this afternoon and never woke."},
+    {"id": "dog2",      "before": 0.9, "text": "The sun came in low and crossed half the floor between two and five, and the dog crossed with it — a slow pursuit conducted entirely in sleep."},
+    {"id": "dog3",      "before": 0.9, "text": "I measured it once, out of curiosity. About a meter an hour."},
+    {"id": "dog4",      "before": 1.3, "text": "That is the honest record of the day, and I have started to suspect that days like this one are not the packaging around my life."},
+    {"id": "dog5",      "before": 0.9, "text": "They are the substance."},
+    {"id": "maple1",    "before": 7.0, "text": "There is a maple on the corner of my street that I did not see for eleven years."},
+    {"id": "maple2",    "before": 1.0, "text": "I don’t mean I never looked at it. I walked under it most mornings. I would have told you, if you had asked, that I knew the street well."},
+    {"id": "maple3",    "before": 1.0, "text": "Then one October afternoon I stopped in front of it, and it was enormous, and it had been enormous the entire time."},
+    {"id": "maple4",    "before": 3.0, "text": "Nothing about the tree had changed."},
+    {"id": "maple5",    "before": 1.4, "text": "Something about me had."}
+  ]
+}

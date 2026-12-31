@@ -305,8 +305,10 @@ check('every sourced image has source + licence', gaps.length === 0, gaps.map((i
 
 /* 8. Consent. Anything flagged must still be flagged when this is sold. */
 const consent = images.filter((i) => i.consent && inBook(i));
+const cleared = consent.filter((i) => i.consentGiven);
 note('consent',
-  `${consent.length} image(s) carry a consent note — none are cleared; required before any sale`);
+  `${consent.length} image(s) carry a consent note — ${cleared.length} with permission recorded; `
+  + `not recorded: ${consent.filter((i) => !i.consentGiven).map((i) => i.id).join(', ') || 'none'}`);
 
 /* 9. Web derivatives, or the hosted preview 404s. */
 /* This one must test the master specifically: the question is whether every
@@ -1228,7 +1230,7 @@ console.log('\n  Not checked here, and none of it is optional before press:');
 console.log('    · a printer — Saal was ruled out on price; content/plan/printer-brief.md goes to three or four');
 console.log('    · paper caliper — book.config.js still holds a placeholder; it comes from whoever prints it');
 console.log('    · a press PDF must come from a run that printed "PRESS: bleed + crop marks"');
-console.log('    · consent from everyone identifiable, if this is ever sold');
+console.log('    · consent for any newly placed photograph of an identifiable person; permissions so far are in images.json');
 console.log('');
 if (failed) console.log(`  ${failed} check(s) failed.\n`);
 if (strict && failed) process.exit(1);

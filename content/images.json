@@ -1060,7 +1060,8 @@
     },
     {
       "id": "field-note-01-lake",
-      "consent": "A boy is fishing at the railing, in profile, face clearly visible. Not Adam's child. Ask before any sale, and before any use outside the family copies.  MEASURED 22 Aug 2026, and three details in the earlier version of this note were wrong. He is NOT in the lower left and does NOT sit in the corner — he stands at roughly 46 percent of the frame width, dead center along the bottom edge. And he is cut off by that edge: about 149 px of 1400, so near 32 mm on a 300 mm page and about 30 mm after the bleed is trimmed, not the 55 mm this note used to claim. The 55 mm was his estimated full stature, not what prints.  The face measurement was right and is the one that matters: about 40 px, near 8.6 mm on the page, in profile and recognisable to anyone who knows him. He remains the largest an unconsented person appears anywhere in this book.  The crop advice has to change with the position. Cropping him out is NOT trimming a corner — it means losing the whole bottom band, railing and walkway together, which is most of the foreground. That is a real recomposition of the picture, not a trim. Ask first; crop only if the answer is no, and expect to lose more than a corner.",
+      "consent": "PERMISSION GIVEN, reported by Adam 31 Dec 2026. A boy is fishing at the railing, in profile, face clearly visible. Not Adam's child.  MEASURED 22 Aug 2026, and three details in the earlier version of this note were wrong. He is NOT in the lower left and does NOT sit in the corner — he stands at roughly 46 percent of the frame width, dead center along the bottom edge. And he is cut off by that edge: about 149 px of 1400, so near 32 mm on a 300 mm page and about 30 mm after the bleed is trimmed, not the 55 mm this note used to claim. The 55 mm was his estimated full stature, not what prints.  The face measurement was right and is the one that matters: about 40 px, near 8.6 mm on the page, in profile and recognisable to anyone who knows him. He remains the largest a stranger appears anywhere in this book.  No crop is needed. If one is ever considered, cropping him out is NOT trimming a corner — it means losing the whole bottom band, railing and walkway together, which is most of the foreground. That is a real recomposition of the picture, not a trim.",
+      "consentGiven": "2026-12-31",
       "filename": "field-note-01-lake.jpg",
       "kind": "personal",
       "role": "personal",
@@ -1409,7 +1410,8 @@
       "captured": "Jan 23, 2020 4:29:10 pm",
       "capturedSource": "Facebook data export, album HTML \"Taken\" field. NOTE: this dates the digital file, not the portrait. The photograph is of a print, made in the mid-1980s and copied with a phone in 2020. The book must never caption it with the 2020 date.",
       "selection": "Facebook archive, Photos. Identified by Adam as his father. The only pre-network studio portrait in the archive, and the essay is about the pre-network world.",
-      "consent": "Adam's father is living and identifiable at 300 mm. Fine for the family copies. BEFORE ANY SALE OR PUBLIC DISTRIBUTION HE MUST BE ASKED — see the consent rule in content/plan/personal-archive.md."
+      "consent": "PERMISSION GIVEN, reported by Adam 31 Dec 2026. Adam's father is living and identifiable at 300 mm.",
+      "consentGiven": "2026-12-31"
     },
     {
       "id": "before-time-02-answering-machine",
@@ -2587,7 +2589,8 @@
       "target": "4284 × 3213 px — 1,183 dpi at 92 mm; the derivative caps it",
       "origin": "own photograph",
       "capturedSource": "EXIF in the file — 24 Sep 2024, 15:05.",
-      "consent": "Fabiola, posed and looking at the lens. Outside the candid rule, which exists for strangers and does not apply here — but it is her picture as much as Adam's, so ask her before it is printed.",
+      "consent": "PERMISSION GIVEN, reported by Adam 31 Dec 2026. Fabiola, posed and looking at the lens. Outside the candid rule, which exists for strangers and does not apply here — but it is her picture as much as Adam's, which is why she was asked.",
+      "consentGiven": "2026-12-31",
       "selection": "iPhoto library, verified by eye 21 Aug 2026.",
       "render": "~/Desktop/photo libraries/photo library edits/IMG_1051.jpeg — Adam's own crop and grade, rendered by Photos at 3213 × 5712. Where his crop is the composition this is the file to place; the original above has more pixels for re-cropping. Verify the render against the subject line before use: the subject describes the ORIGINAL framing, and a crop can exclude parts of it.",
       "status": "placed",

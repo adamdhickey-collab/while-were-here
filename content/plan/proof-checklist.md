@@ -116,7 +116,6 @@ readable download. They fail at each other's jobs.
 
 - Paper caliper is a placeholder. The spine number is provisional until a printer
   supplies it.
-- Consent from everyone identifiable, if this is ever sold rather than given.
 
 The solar survey on essay one's opener was the third item here until
 29 Aug 2026: six wrong text values baked into the JPEG, the only disputed claim

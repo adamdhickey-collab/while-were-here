@@ -14,9 +14,9 @@ against it; Saal was ruled out on price on 23 Aug 2026, so it is now the actual
 count rather than a limit. Adding a spread still means removing one until a
 printer says otherwise.
 
-Four things stand between this and a press file, and none of them is code:
-choosing a printer, that printer's paper caliper, whether they want PDF/X-1a,
-and consent from anyone identifiable if the book is ever sold. They live in
+Three things stand between this and a press file, and none of them is code:
+choosing a printer, that printer's paper caliper, and whether they want
+PDF/X-1a. They live in
 [open-questions.md](content/plan/open-questions.md), and
 [printer-brief.md](content/plan/printer-brief.md) is the enquiry to send.
 

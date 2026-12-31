@@ -87,18 +87,19 @@ Both shapes now exist, so whichever they ask for is ready:
 derived, so if the answer is "one file" it can simply be deleted. `pdfcheck`
 watches its staleness along with the others either way.
 
-### 3 · Consent, if this is ever sold
-**Eight** images carry a `consent` note in `content/images.json`. **None are
-cleared.** Fine for family copies; every one needs asking before a sale.
+### 3 · Consent — permission given for the people in this edition
+**Settled 31 Dec 2026.** Adam reports permission from the people featured in the
+book. The three placed photographs with an identifiable person now carry
+`consentGiven` in `content/images.json`: `before-time-01-father-portrait`,
+`ordinary-days-01l-fabiola-sign` and `field-note-01-lake`.
 
-The heaviest is no longer the Thanksgiving frame. It is **`field-note-01-lake`**,
-found on 21 Aug by opening files rather than reading manifest lines: a child
-fishing at the railing, in profile, face clearly visible, printed **300 mm full
-bleed** — about 30 mm of figure and 8.6 mm of face, the largest an unconsented
-person appears anywhere in the book (re-measured 22 Aug 2026 — the earlier 55 mm was his
-estimated full stature, not what prints; he is cut off by the bottom edge). Not Adam's child. `before-time-06-thanksgiving`
-is second — identifiable adults and two children, whose parents have to be asked
-on their behalf.
+Two more placed images carry a note but show nobody identifiable at their
+printed size: `pilgrimage-02-fatima-esplanade` and `pilgrimage-08-plaza-stones`.
+Their limit stands: do not enlarge either without looking again.
+
+**Unplaced photographs are not covered.** `before-time-06-thanksgiving`,
+`here-07-ceremony`, `field-note-04-firepit` and the `library-` frames keep their
+notes as written, and need asking if they are ever placed.
 
 `P1050320` from the photo library would join this list if it were ever placed;
 it has an identifiable adult and is not currently in the book.

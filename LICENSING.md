@@ -130,9 +130,10 @@ automatically, with its `credit` and `license` fields.
 updates itself. `npm run credits` still flags any entry missing them. Do not
 hand-edit the imprint into a template.
 
-Still outstanding before any sale, and not a licensing matter but a consent one:
-the `consent` fields on `before-time-01-father-portrait`, `before-time-06-thanksgiving`,
-`here-07-ceremony` and `pilgrimage-08-plaza-stones`.
+Consent is recorded separately from licensing, in the `consent` and
+`consentGiven` fields of `content/images.json`. Adam reported permission from the
+people featured in this edition on 31 Dec 2026. `before-time-06-thanksgiving` and
+`here-07-ceremony` are not placed in it and would need asking if they return.
 
 ### The spreads PDF on the public site — added 24 Aug 2026
 

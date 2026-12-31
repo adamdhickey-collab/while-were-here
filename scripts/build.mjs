@@ -1004,12 +1004,13 @@ export async function build() {
         || body.includes(`${slug}-plate-1.png`);
   };
   const credited = Object.values(imagesById).filter((i) => i.origin === 'archive' && inBook(i));
-  body = body.replace(L.CREDIT_MARKER, credited.map(L.creditLine).join(''));
+  const leaves = body.split(/(?=<section[^>]*class="[^"]*\bpage\b)/).filter((h) => h.startsWith('<section'));
+  const leafOf = (i) => leaves.findIndex((h) => h.includes(i.filename) || h.includes(`${i.slug || i.id}-plate-1.png`));
+  body = body.replace(L.CREDIT_MARKER, () => credited.map((i) => L.creditLine(i, leafOf(i))).join(''));
 
   /* AI-generated pictures, by printed page, read off the composed book for the
      same reason as the credits: a hand-kept list of pages is wrong after the
      first spread moves. The front cover is sheet 0, so sheet N is page N. */
-  const leaves = body.split(/(?=<section[^>]*class="[^"]*\bpage\b)/).filter((h) => h.startsWith('<section'));
   const under = (i) => /^(ground|hand)-/.test(i.id);
   const madeWithAi = Object.values(imagesById).filter((i) => i.status === 'generated' && i.origin !== 'original');
   const where = (list) => {

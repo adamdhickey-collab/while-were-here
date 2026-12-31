@@ -11,20 +11,25 @@ degrees beside "216.8". An outside review found the first two on 31 Dec 2026.
 
 Altitude is measured up from the horizon. So the sun comes down its own dashed
 line until the ray to it climbs 35.0 degrees from the W-E line, the arc moves to
-the horizon end of that ray, and the azimuth arrow turns to 216.8 on the drawn
+the horizon end of that ray, and the azimuth arrow turns to 216.7 on the drawn
 compass (whose perspective is solved from the ellipse and its center). The S
 moves to due south. The sun and the lettering are the plate's own ink, lifted
 and set down again; only the ray, the arc and the arrow are redrawn, in ink
 sampled from the plate.
 
-It ran ONCE, 31 Dec 2026, on the plate as committed at 301f9cc. The file in the
-repository is its OUTPUT. The coordinates mean nothing against any other image.
+The printed bearing changes too: 216.8 came from a coarser formula, and the date-
+specific one gives 216.66. The new 7 and the decimal point, which resurvey.py had
+smudged, are lifted from the plate's own LAT line.
+
+It ran on 31 Dec 2026, on the plate as committed at 301f9cc (twice from that same
+file: the bearing was added the second time). The file in the repository is its
+OUTPUT. The coordinates mean nothing against any other image.
 """
 import argparse, math
 import cv2
 import numpy as np
 
-ALT, AZ = 35.0, 216.8
+ALT, AZ = 35.0, 216.7
 # surveyed on a 1170 px crop, converted to the 4000 px plate
 K, OX, OY = 2031 / 1170, 52, 130
 P = lambda x, y: (OX + K * x, OY + K * y)
@@ -98,6 +103,20 @@ def main():
     def head(tip, deg, n=34, spread=17):
         for s in (-spread, spread):
             r = math.radians(deg + 180 + s); stroke(tip, (tip[0] + n * math.cos(r), tip[1] + n * math.sin(r)))
+    # AZIMUTH 216.8 -> 216.7
+    def strength(b):
+        l, t, r_, bt = b
+        c = gray[t:bt, l:r_].astype(np.float32); base = np.percentile(c, 75)
+        d = np.clip(base - c - 10, 0, None)
+        return (np.clip(d / max(np.percentile(d, 90), 1), 0, 1) ** 0.6)[..., None]
+    x0, y0, x1, y1 = 1341, 1662, 1396, 1709
+    patch = np.zeros(im.shape[:2], np.uint8); cv2.rectangle(patch, (x0, y0), (x1, y1), 255, -1)
+    patch &= cv2.dilate(((hat > 5) | (top > 5)).astype(np.uint8) * 255, np.ones((7, 7), np.uint8))
+    filled = cv2.inpaint(im, patch, 5, cv2.INPAINT_TELEA).astype(np.float32)
+    out[y0:y1 + 1, x0:x1 + 1] = filled[y0:y1 + 1, x0:x1 + 1]
+    for box_, (tx, ty) in (((357, 386, 384, 427), (1365, 1667)), ((312, 412, 327, 428), (1348, 1693))):
+        a_ = strength(box_); h_, w_ = a_.shape[:2]; at = out[ty:ty + h_, tx:tx + w_]
+        out[ty:ty + h_, tx:tx + w_] = at * (1 - a_) + col * a_
     # ray, from the horizon to just short of the sun
     d = math.degrees(math.atan2(new_sun[1] - VERTEX[1], new_sun[0] - VERTEX[0])); u = (math.cos(math.radians(d)), math.sin(math.radians(d)))
     L = math.dist(VERTEX, new_sun); tip = (VERTEX[0] + u[0] * (L - 52), VERTEX[1] + u[1] * (L - 52))

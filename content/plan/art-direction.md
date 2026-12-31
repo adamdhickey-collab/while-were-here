@@ -274,7 +274,7 @@ typography, and one scientific gesture: **a dot with rays**, half compass rose
 and half dandelion, drawn slightly irregular. Built as `radiant()` and used at
 21 mm on the front, 15 mm on the back, and small on the bare pull-quote spread.
 
-Back cover carries the coda: *Look closer. Stay curious. Be kind.*
+Back cover closes on: *For the person you’d choose to spend an ordinary Tuesday with.*
 
 The mood boards show the title on a single letterspaced line; the written brief
 specifies a three-line stack. Currently the three-line stack, with the mark

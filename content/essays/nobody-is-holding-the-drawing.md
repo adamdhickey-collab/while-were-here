@@ -64,10 +64,6 @@ spreads:
     blocks: [fig]
     caption: >-
       <b>Figure 2.</b> A muqarnas vault at the Alhambra: thousands of small cells stepping inward to one form. The essay's exception — this ceiling had a diagram.
-    marginNote: >-
-      Research on working memory finds a central capacity averaging about four
-      chunks in adults, with the exact figure depending on the task and on what
-      counts as a chunk.
   - type: reading
     variant: two
     subhead: What Tools Remember

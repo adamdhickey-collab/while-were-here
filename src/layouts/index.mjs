@@ -222,7 +222,7 @@ export const coverBack = (bookData, ctx, variant) => {
         ${key === 'seed' ? '' : `<div class="cover-back__art">${figure(art, { root: ctx.root })}</div>
         <div class="cover-back__mark">${radiant(15)}</div>`}
         <div class="cover-back__meta">
-          <p class="cover-back__blurb">${esc(bookData.backCoverBlurb)}</p>
+          ${[bookData.backCoverBlurb].flat().map((p) => `<p class="cover-back__blurb">${esc(p)}</p>`).join('')}
           ${/* Only when there is an ISBN to print. This block used to be
                 hardcoded and read "ISBN & barcode placement" on every build —
                 a visible placeholder on the back of a book whose first copies
@@ -236,7 +236,7 @@ export const coverBack = (bookData, ctx, variant) => {
                 a single copy. */''}
           ${bookData.isbn ? `<div class="cover-back__isbn">${esc(bookData.isbn)}</div>` : ''}
         </div>
-        <p class="cover-back__coda">Look closer. Stay curious. Be kind.</p>
+        <p class="cover-back__coda">${esc(bookData.backCoverCoda)}</p>
       </div>`,
   }],
   };
@@ -448,8 +448,8 @@ export const backMatter = (bookData, images = []) => ({
    bare space, so the line read "…composited for this book Pexels License" as
    one run-on sentence. Separated with the middle dot the book already uses in
    every spec line, and non-breaking so a licence never starts a line alone. */
-export const creditLine = (i) =>
-  `<li><span class="imprint__what">${esc(creditLabel(i.id))}</span> — ${esc(i.credit || '')}`
+export const creditLine = (i, page) =>
+  `<li><span class="imprint__what">${esc(creditLabel(i.id))}</span>${page > 0 ? `, page ${page}` : ''} — ${esc(i.credit || '')}`
   + (i.license ? `&nbsp;·&nbsp;<span class="imprint__lic">${esc(i.license)}</span>` : '')
   /* The licence URI, for the one licence that asks for it. CC BY 2.0 §4a
      says a copy of the licence, or its URI, travels with every copy of the

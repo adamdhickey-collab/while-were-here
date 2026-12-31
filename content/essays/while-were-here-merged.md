@@ -222,9 +222,7 @@ froze and opened without us. Roads were laid along older paths. Languages arrive
 that are gone. After it, the same systems will continue in altered forms. This
 scale can make one life look negligible, but size and importance are not the same
 measurement. A small interval can contain every person a person knows, every room
-remembered, and every choice that changed the next day. The bracket is not an
-error in the larger timeline. It is the only section available for experience.
-Its limits do not make its contents less real. They give the contents a location.
+remembered, and every choice that changed the next day.
 
 <!-- block: fig -->
 
@@ -298,9 +296,7 @@ Then the light leaves the floor, and she remains where she was, now resting in
 shadow. In the kitchen, water runs long enough to fill a pot. Someone outside
 calls to another person across the street. A plane passes above the roof without
 appearing between the branches. None of these events asks to be kept. Most will
-be gone before the room is dark. Their disappearance does not make them
-incomplete. They occurred inside the available bracket and altered what followed
-by a small amount.
+be gone before the room is dark.
 
 The pot will boil while the dog wakes. Someone will call a name from the next
 room.

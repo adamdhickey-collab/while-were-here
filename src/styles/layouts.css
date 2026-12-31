@@ -1328,7 +1328,7 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 30mm;
+  gap: var(--sp-6);
 }
 
 .handed__item {

@@ -378,10 +378,8 @@ the user has to learn the difference.
 <!-- block: s5a -->
 
 For a short period, both conditions exist in the same room. The old way of
-working sits beside the new one, and professions change inside that overlap. A
-designer can produce more variations
-before a meeting. A programmer can begin with a proposed function instead of an
-empty file. Review becomes a larger part of the craft. Faster production can
+working sits beside the new one, and professions change inside that overlap.
+Review becomes a larger part of the craft. Faster production can
 create room for judgment, or it can become the reason more production is
 demanded. The person who once made every first draft becomes responsible for
 detecting the subtle failure that an effortless draft conceals.
@@ -406,8 +404,9 @@ nothing in this book happens. The sun stood at sixty-one degrees, too high to
 throw a patch of light that long. I had looked at it many times and seen only how
 exact it was.
 
-The light on the floor was right. A sun at thirty-five degrees makes that shape,
-and Minneapolis has one at three o'clock on the first of October. I kept the dog
+The light on the floor disagreed. Its measurements suggest a sun at about
+thirty-five degrees, and Minneapolis has one at three o'clock on the first of
+October. I kept the dog
 and the floor, and moved the sun.
 
 <!-- block: s6b -->

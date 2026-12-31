@@ -125,7 +125,7 @@
       "target": "4000 × 4000 px",
       "status": "generated",
       "selection": "—",
-      "revision": "CORRECTED AGAIN 31 Dec 2026 by scripts/resun.py: the solar diagram drew its sun 59 degrees above the horizon beside ALTITUDE 35.0. The sun now sits at 35.0, the arc is measured from the horizon, and the azimuth arrow points at 216.8. — earlier note follows. Specimen color moss #68735B on the key lines and the label chip. The overlay must be drafted, not sketched — real angles, real units. It should take a beat before the reader realises the diagram is serious. CORRECTED 29 Aug 2026, in the pixels rather than by regeneration. The plate now prints LAT 44.9778 N, LON 93.2650 W, DATE 01 / 10, TIME 15:00, ALTITUDE 35.0, AZIMUTH 216.8, and the specimen card reads ORIENTATION: 217 and DATE: 01/ 10. The finding of 24 Aug 2026 stood: the ARTWORK IS RIGHT — a 1180 x 2018 mm patch through a 1180 x 1420 mm aperture is what a 35.1-degree sun produces — and only the printed text disagreed with it, so regenerating the image to fix six values would have thrown away a correct drawing to correct its captions. scripts/resurvey.py instead inpainted the wrong glyphs out and transplanted the right digits from elsewhere on the same plate — no type from outside the image — scaled to each line's digit height, seated on each line's baseline, and calibrated to each line's own ink darkness against the local ground; the farthest transplant lands within 13 percent of its neighbours' stroke depth. 24 glyph cells changed in 14 regions, 14,411 px, 0.09 percent of the plate; nothing drawn moved. The card's DATE also read 21/ 06 — a seventh wrong value the 24 Aug note did not list — and was corrected with the rest, because a card disagreeing with the block above it would have been a new fault of exactly the old kind. ORIENTATION took 217 rather than SW because 217 is checkable against the AZIMUTH the plate prints and SW is not. The old numbers, for the record: LAT 45.4167 N, LON 75.7000 W (Ottawa), DATE 21 / 06, ALTITUDE 61.2, AZIMUTH 212.7, ORIENTATION: 1180 (the window width, not a bearing).",
+      "revision": "CORRECTED AGAIN 31 Dec 2026 by scripts/resun.py: the solar diagram drew its sun 59 degrees above the horizon beside ALTITUDE 35.0. The sun now sits at 35.0, the arc is measured from the horizon, and the azimuth arrow and its label read 216.7. — earlier note follows. Specimen color moss #68735B on the key lines and the label chip. The overlay must be drafted, not sketched — real angles, real units. It should take a beat before the reader realises the diagram is serious. CORRECTED 29 Aug 2026, in the pixels rather than by regeneration. The plate now prints LAT 44.9778 N, LON 93.2650 W, DATE 01 / 10, TIME 15:00, ALTITUDE 35.0, AZIMUTH 216.8, and the specimen card reads ORIENTATION: 217 and DATE: 01/ 10. The finding of 24 Aug 2026 stood: the ARTWORK IS RIGHT — a 1180 x 2018 mm patch through a 1180 x 1420 mm aperture is what a 35.1-degree sun produces — and only the printed text disagreed with it, so regenerating the image to fix six values would have thrown away a correct drawing to correct its captions. scripts/resurvey.py instead inpainted the wrong glyphs out and transplanted the right digits from elsewhere on the same plate — no type from outside the image — scaled to each line's digit height, seated on each line's baseline, and calibrated to each line's own ink darkness against the local ground; the farthest transplant lands within 13 percent of its neighbours' stroke depth. 24 glyph cells changed in 14 regions, 14,411 px, 0.09 percent of the plate; nothing drawn moved. The card's DATE also read 21/ 06 — a seventh wrong value the 24 Aug note did not list — and was corrected with the rest, because a card disagreeing with the block above it would have been a new fault of exactly the old kind. ORIENTATION took 217 rather than SW because 217 is checkable against the AZIMUTH the plate prints and SW is not. The old numbers, for the record: LAT 45.4167 N, LON 75.7000 W (Ottawa), DATE 21 / 06, ALTITUDE 61.2, AZIMUTH 212.7, ORIENTATION: 1180 (the window width, not a bearing).",
       "composite": true,
       "aiLabel": true
     },
@@ -642,7 +642,8 @@
       "target": "1024 × 1024 px (ChatGPT's largest for 1:1 — 85 dpi at 306 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. A screen print of a forest horizon was tried here and pulled. See content/plan/screen-print.md. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach."
+      "revision": "UPSCALED 2× 23 Aug 2026 with EDSR (eugenesiow/edsr-base), the same pass that took the seed cover from 106 to 200 dpi. Judged before replacing, on the plates most likely to fail: the hairline rings of a drawing, and the clamp edges, wood scratches and film grain of the two photographic composites — SR was cleaner than Lanczos on all of them, with no invented detail. The originals are preserved in git history. Adam's own camera photographs were NOT upscaled; resampling a real photograph's texture is a different decision and was not taken here. — earlier note follows. A screen print of a forest horizon was tried here and pulled. See content/plan/screen-print.md. Target lowered 20 Aug 2026 to the largest canvas ChatGPT actually produces. The previous figure asked for a resolution no available generator could reach.",
+      "aiLabel": true
     },
     {
       "id": "systems-01-observation-hive",
@@ -758,7 +759,8 @@
       "status": "generated",
       "selection": "—",
       "revision": "Specimen color lake #3E6B87 on the sight-lines. The corner is surveyed with the seriousness of a battlefield plan. The label reading 'nothing in particular' is the only joke and it is not flagged. Reduced to 3000 px on 20 Aug 2026. It had been sized for a 600 mm crossover that does not exist — at the band's real 236 mm the old file resolved 969 dpi and the three together took 69 MB of the repository. 3000 px is 323 dpi at that width.",
-      "composite": true
+      "composite": true,
+      "aiLabel": true
     },
     {
       "id": "hand-01-marginalia-set",
@@ -1621,7 +1623,8 @@
       "target": "3000 × 1000 px (323 dpi at 236 mm)",
       "status": "generated",
       "composite": false,
-      "revision": "Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target. Reduced to 3000 px on 20 Aug 2026. It had been sized for a 600 mm crossover that does not exist — at the band's real 236 mm the old file resolved 969 dpi and the three together took 69 MB of the repository. 3000 px is 323 dpi at that width."
+      "revision": "Spread description corrected 20 Aug 2026. It read “across the fold”, but .reading__band spans the twelve-column grid inside one page's text block — the band is 236 × 82 mm on the verso and has never crossed the fold. The wrong width had been used to compute this entry's resolution target. Reduced to 3000 px on 20 Aug 2026. It had been sized for a 600 mm crossover that does not exist — at the band's real 236 mm the old file resolved 969 dpi and the three together took 69 MB of the repository. 3000 px is 323 dpi at that width.",
+      "aiLabel": true
     },
     {
       "id": "here-03-two-rooms",
@@ -1954,14 +1957,14 @@
       "concept": "An object made by one person for one reader.",
       "purpose": "First entry in the closing catalog. It is a book with a print run of one.",
       "aspect": "4:3",
-      "target": "3830 × 2808 px (1351 dpi at 72 mm, measuring the width against the slot width as every other entry here does) — camera original. Was 320 dpi.",
+      "target": "2430 × 2110 px at 96 mm wide, 643 dpi — cropped from the camera original.",
       "status": "placed",
       "composite": false,
       "origin": "own photograph",
       "captured": "Jun 20, 2017 2:39:36 pm",
       "capturedSource": "Facebook data export, album HTML \"Taken\" field. The JPEG EXIF was stripped on upload; Facebook kept the capture timestamp in its own metadata and returns it in the export.",
       "selection": "Facebook archive, Photos. Two frames exist of this book; the open one carries the sentence and the hand.",
-      "revision": "RE-CUT FROM THE CAMERA ORIGINAL 22 Aug 2026, score 3.6, window (161,216)–(3991,3024). NO CHANGE ON THE PAGE: 900 px already gave 320 dpi in a 72 mm catalogue cell. Taken because a master should be the master and this frame may be wanted larger. — earlier note follows. Cropped from 960 × 720 to trim table above and left. Not retouched, not upscaled."
+      "revision": "CROPPED CLOSER 31 Dec 2026, to the open book and the hand, so that “I love hiking with you” can be read on the page. The wider frame is in git history at fa1eaeb. — earlier note follows. RE-CUT FROM THE CAMERA ORIGINAL 22 Aug 2026, score 3.6, window (161,216)–(3991,3024). NO CHANGE ON THE PAGE: 900 px already gave 320 dpi in a 72 mm catalogue cell. Taken because a master should be the master and this frame may be wanted larger. — earlier note follows. Cropped from 960 × 720 to trim table above and left. Not retouched, not upscaled."
     },
     {
       "id": "handed-02-misery-is",

@@ -5,8 +5,12 @@
   "coverVariant": "bleed",
   "backCoverVariant": "seed",
   "author": "Adam Hickey",
-  "backCoverLine": "You can walk around a familiar lake believing almost nothing is happening, while simultaneously moving through thousands of invisible systems.",
-  "backCoverBlurb": "Essays on attention, on order that arrives with nobody holding a plan, on living inside a change while its rules are still unsettled, and on the ordinary shared days that turn out to be the whole thing. Four of them, meant to be read in order — each about the length of a walk.",
+  "backCoverLine": "The dog moved twice this afternoon and never woke.",
+  "backCoverBlurb": [
+    "The sun crossed the floor, and she crossed with it. Adam Hickey measured it once, out of curiosity. About a meter an hour.",
+    "These four illustrated essays look that closely at ordinary things: a pencil mark on a board, a dog tag with a web address, a walk around a lake, a patch of sunlight a machine got wrong. Near the end is a book Fabiola made for one reader. It says, “I love hiking with you.”"
+  ],
+  "backCoverCoda": "For the person you’d choose to spend an ordinary Tuesday with.",
   "sequence": [
     {
       "type": "cover-front"

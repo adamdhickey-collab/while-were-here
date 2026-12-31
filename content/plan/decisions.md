@@ -1749,3 +1749,32 @@ From an outside review of the book as something to sell.
 - **p. 64** says advertisers "using" your information, as Meta's file does.
 - **Essay openings print in ordinary type.** Only their first line was meant to
   be in small capitals; the PDF set the whole paragraph that way.
+
+## The revision audit — 31 Dec 2026
+
+A second outside pass checked the book against the publisher's review.
+
+- **p. 23 stands.** Adam confirms he photographed one tree four times, one
+  photograph a season. The four generated lakeshore plates are not those
+  pictures and must never stand in for them. The real ones belong on p. 24.
+- **p. 10** prints 216.7, not 216.8, from the date-specific USNO equations, which
+  p. 99 now cites. The short NOAA series is good to about half a degree.
+- **p. 72** no longer calls the light on the floor right, only consistent with a
+  sun at about thirty-five degrees.
+- **Every AI picture shown as a picture carries the label**, drawings included.
+  The outside photo credits on p. 100 give their pages.
+- **Cut:** the memory note on p. 45 (this reverses its move there earlier today),
+  the two workplace examples on p. 70, the bracket's explanation on p. 87, and
+  the two sentences before the pot on p. 94.
+- **p. 98** shows Fabiola's book closer, so its line can be read.
+
+Not taken: labels on the covers themselves, a maker and license for every
+picture, a separate elevation diagram. Title, size and page order are open.
+
+## The back cover opens on the dog — 31 Dec 2026
+
+It led with a familiar lake and "thousands of invisible systems", which names no
+person and no reason to give the book. Adam approved new words: the dog and the
+light first, then the objects the essays look at, then Fabiola's book, then who
+it is for. "Look closer. Stay curious. Be kind." is retired. Nothing in it
+depends on the title, which is still open.

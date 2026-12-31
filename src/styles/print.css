@@ -167,6 +167,27 @@ html, body {
 }
 .figure--contain img { object-fit: contain; }
 
+/* Printed on an AI-made picture that could pass for a photograph. It carries its
+   own paper, because the picture under it may be any tone; the colors are named
+   rather than --ink, which turns to paper on the dark stages. */
+.ai-label {
+  position: absolute;
+  left: var(--sp-2);
+  bottom: var(--sp-2);
+  padding: var(--sp-1) var(--sp-2);
+  background: var(--paper);
+  color: var(--charcoal);
+  font-family: var(--font-note);
+  font-size: var(--t-micro);
+  line-height: 1;
+}
+/* Where the picture runs to the cut edge, the label stays inside the safe area.
+   The opener's lower corners are already full of drawing, so it goes up. */
+.figure--bleed .ai-label,
+.field-note--plate .ai-label,
+.image-essay--tall .ai-label { left: var(--safe); bottom: var(--safe); }
+.opener__verso .ai-label { left: auto; bottom: auto; right: var(--safe); top: var(--safe); }
+
 /* A single image spanning both pages: each page shows one half of it. */
 .figure--spread-left img,
 .figure--spread-right img { width: 200%; height: 100%; object-fit: cover; }

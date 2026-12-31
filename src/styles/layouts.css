@@ -1472,6 +1472,7 @@
    strength of one bisect run that did not reproduce. It is kept as margins
    anyway: a vertical list of single lines wants margins, and it is one less
    flex container on a print path that has now demonstrably surprised us once. */
+.sources__head--next { margin-top: var(--sp-5); }
 .sources__list {
   list-style: none;
   margin: 0;

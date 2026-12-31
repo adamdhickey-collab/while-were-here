@@ -294,6 +294,7 @@ const creditLabel = (id) => id.split('-').slice(2).join(' ');
    Deriving the list from the composed HTML rather than from the manifest means
    the credits cannot say a thing the book does not contain. */
 export const CREDIT_MARKER = '<!--imprint-credits-->';
+export const AI_MARKER = '<!--imprint-ai-->';
 
 /* Sources, above the imprint on the same page. The book had no notes page and
    no bibliography: every number was inline-attributed in the prose or in a
@@ -406,7 +407,7 @@ export const sourceLine = (f) => {
 export const imprint = (bookData) => `
     <div class="imprint">
       <p class="imprint__line">© ${bookData.year || 2026} ${esc(bookData.author)}. All rights reserved.</p>
-      <p class="imprint__line">Photographs, drawings and diagrams by ${esc(bookData.author)} except as listed.</p>
+      <p class="imprint__line">Photographs and diagrams by ${esc(bookData.author)} except as listed. Some pictures were made with AI, and they are listed at the back of the book.</p>
     </div>`;
 
 /* The back matter: sources on the recto facing Handed Over, credits on the leaf
@@ -434,6 +435,7 @@ export const backMatter = (bookData, images = []) => ({
             <div class="imprint">
               <h2 class="sources__head">Image credits</h2>
               <ul class="imprint__credits">${CREDIT_MARKER}</ul>
+              ${AI_MARKER}
             </div>` : ''}
           <div class="titlespread__foot"><span class="dot"></span></div>
         </div>`,

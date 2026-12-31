@@ -213,10 +213,9 @@
 .prose > p:first-child {
   text-indent: 0;
 }
-.prose--lead > p:first-child::first-line {
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.06em;
-}
+/* The lead's first line was set in small capitals. Vivliostyle applied
+   ::first-line to the whole paragraph, so four openings printed entirely in
+   capitals while the browser showed one line of them. Removed 31 Dec 2026. */
 .prose--generous {
   font-size: var(--t-body);
   line-height: var(--lh-body-lg);

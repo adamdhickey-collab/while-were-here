@@ -51,7 +51,7 @@ spreads:
     lede: On watching it become ordinary
     record:
       variant: dense
-      title: Advertisers holding your activity or information
+      title: Advertisers using your activity or information
       count: 7,325 unique · 154 shown
       source: >-
         Meta Platforms, "Advertisers using your activity or information".
@@ -249,8 +249,8 @@ spreads:
       91 percent in 2025.
     insetOn: verso
     inset:
-      image: privilege-08-vhs-shelf
-      caption: A format that outlived its machines.
+      image: privilege-09-two-suns
+      caption: The sun as first drawn, and as corrected.
   - type: closing
     line: The driver follows the phone and passes a field that the old road never reached.
     image: privilege-06-closing-cursor
@@ -399,16 +399,16 @@ natural, because they will be old.
 
 <!-- block: s6a -->
 
-I asked a machine to draw the sunlight on the first page of this book, with real
+I asked a machine to draw the sunlight beside the first essay, with real
 angles and real units. It gave me a sleeping dog, a bare floor, and a survey in
 fine green type. The dog was not my dog. The coordinates were for Ottawa, where
 nothing in this book happens. The sun stood at sixty-one degrees, too high to
 throw a patch of light that long. I had looked at it many times and seen only how
 exact it was.
 
-The drawing itself was right. A sun at thirty-five degrees makes that shape, and
-Minneapolis has one at three o'clock on the first of October. I kept the picture
-and changed the numbers.
+The light on the floor was right. A sun at thirty-five degrees makes that shape,
+and Minneapolis has one at three o'clock on the first of October. I kept the dog
+and the floor, and moved the sun.
 
 <!-- block: s6b -->
 

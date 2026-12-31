@@ -67,7 +67,10 @@ export function figure(image, opts = {}) {
   const rel = path.join('images', KIND_DIR[image.kind] || 'photography', image.filename);
   const abs = path.join(root, 'public', rel);
   if (fs.existsSync(abs)) {
-    return `<div class="${classes}"><img src="${esc(rel)}" alt="${esc(image.subject)}"></div>`;
+    return `<div class="${classes}"><img src="${esc(rel)}" alt="${esc(image.subject)}">${
+      /* Set only on AI pictures a reader could take for a photograph. The full
+         list, drawings included, is on the credits page. */
+      image.aiLabel ? '<span class="ai-label"><span>AI-generated</span></span>' : ''}</div>`;
   }
 
   return `<div class="${classes}">

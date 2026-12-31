@@ -1732,3 +1732,20 @@ true. **This ends the third-person rule for Parts II–III** (22 Oct 2026).
 
 The first line of p. 73 names its comparison, because the paragraph it used to
 point back to is gone.
+
+## The sun is moved, and AI pictures say so — 31 Dec 2026
+
+From an outside review of the book as something to sell.
+
+- **The opening plate's sun** (p. 10) was drawn at 59 degrees beside a label
+  reading 35.0. `scripts/resun.py` puts it at 35, measures the arc from the
+  horizon, and turns the azimuth arrow to 216.8. The 29 Aug claim that the
+  drawing was right held only for the light on the floor.
+- **p. 72** says so, and shows both suns in place of the video tapes.
+- **AI-generated pictures are labeled on the page** where they could pass for a
+  photograph (`aiLabel` in `content/images.json`). Every one, drawings included,
+  is listed by page on p. 100, counted from the built book. The copyright page no
+  longer credits them to Adam.
+- **p. 64** says advertisers "using" your information, as Meta's file does.
+- **Essay openings print in ordinary type.** Only their first line was meant to
+  be in small capitals; the PDF set the whole paragraph that way.

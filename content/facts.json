@@ -486,9 +486,9 @@
       "replaces": "Nothing. This is the first record in the book that is a real document about its own author rather than a published study or an invented plate."
     },
     {
-      "id": "advertisers-holding-your-data",
+      "id": "advertisers-using-your-data",
       "status": "verified",
-      "claim": "A personal Facebook data export generated on 19 August 2026 lists 7,325 unique advertisers holding or having used the author's activity or information, across 7,499 entries.",
+      "claim": "A personal Facebook data export generated on 19 August 2026 lists 7,325 unique advertisers using the author's activity or information, across 7,499 entries.",
       "usedIn": [
         "essays/the-strange-privilege.md — reproduced record"
       ],

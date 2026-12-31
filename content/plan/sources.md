@@ -387,7 +387,7 @@ Meta Platforms. *Other categories used to reach you*. Download Your Information,
 
 ---
 
-### A personal Facebook data export generated on 19 August 2026 lists 7,325 unique advertisers holding or having used the author's activity or information, across 7,499 entries.
+### A personal Facebook data export generated on 19 August 2026 lists 7,325 unique advertisers using the author's activity or information, across 7,499 entries.
 
 
 Meta Platforms. *Advertisers using your activity or information*. Download Your Information, personal export. 2026. <https://www.facebook.com/dyi>

@@ -1005,6 +1005,27 @@ export async function build() {
   };
   const credited = Object.values(imagesById).filter((i) => i.origin === 'archive' && inBook(i));
   body = body.replace(L.CREDIT_MARKER, credited.map(L.creditLine).join(''));
+
+  /* AI-generated pictures, by printed page, read off the composed book for the
+     same reason as the credits: a hand-kept list of pages is wrong after the
+     first spread moves. The front cover is sheet 0, so sheet N is page N. */
+  const leaves = body.split(/(?=<section[^>]*class="[^"]*\bpage\b)/).filter((h) => h.startsWith('<section'));
+  const under = (i) => /^(ground|hand)-/.test(i.id);
+  const madeWithAi = Object.values(imagesById).filter((i) => i.status === 'generated' && i.origin !== 'original');
+  const where = (list) => {
+    const on = leaves.flatMap((h, n) => list.some((i) => i.filename && h.includes(i.filename)) ? [n] : []);
+    const inner = on.filter((n) => n > 0 && n < leaves.length - 1);
+    const covers = [on.includes(0) && 'front cover', on.includes(leaves.length - 1) && 'back cover'].filter(Boolean);
+    return [...covers, ...(inner.length ? [`pages ${inner.join(', ')}`] : [])].join('; ');
+  };
+  body = body.replace(L.AI_MARKER, `
+    <h2 class="sources__head sources__head--next">Made with AI</h2>
+    <ul class="imprint__credits">
+      <li><span class="imprint__what">pictures</span> — ${where(madeWithAi.filter((i) => !under(i)))}</li>
+      <li><span class="imprint__what">faint drawings and handwriting behind the text</span> — ${where(madeWithAi.filter(under))}</li>
+      <li><span class="imprint__what">notebook page around the author’s photograph</span> — page ${
+        leaves.findIndex((h) => h.includes('ordinary-days-01j-quiet-close'))}</li>
+    </ul>`);
   const dropped = Object.values(imagesById)
     .filter((i) => i.origin === 'archive' && !inBook(i)).map((i) => i.id);
   if (dropped.length) {

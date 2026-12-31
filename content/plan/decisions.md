@@ -1664,3 +1664,23 @@ alone on purpose: the review asked for that ending to stay almost exactly.
 on all 102; verify --strict green; spreads re-cut from a fresh PDF.
 
 **Not taken, and why** — see open-questions.md, "From the October review".
+
+## The headlines open up — 31 Dec 2026
+
+Adam read the display headlines as "a little tight and hard to read", and asked
+for the fix throughout the book.
+
+**The face was already touching.** Falutin Ultra has negative side bearings: an
+n beside an i overlaps by 0.031 em before any tracking. The book then took off
+another 0.03 em (0.022 on essay titles).
+
+**Decided:** +0.015 em on the cover, title page, part titles and pull quote;
++0.025 em on essay titles, closing lines, the dedication and the back cover
+line, because hairlines crowd sooner at small sizes. Both are tokens
+(`--ls-display`, `--ls-headline`). The word-space compensation those faces
+carried is gone with the negative tracking that needed it. Part-title leading
+goes 0.86 → 0.92. The cover's private tracking on "We're" is deleted.
+
+**What it cost:** the essay-title measure goes 172 → 190 mm, or "Nobody Is
+Holding the Drawing" takes a third line. No pages. Subheads and statements are
+the text face and did not change.

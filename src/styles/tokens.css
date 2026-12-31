@@ -157,13 +157,19 @@
   /* ---- Leading ----------------------------------------------------------- */
   --lh-body:        1.62;
   --lh-body-lg:     1.66;
-  --lh-display:     0.86;
+  --lh-display:     0.92;   /* part titles; opened with the tracking        */
   --lh-quote:       0.96;
   --lh-caption:     1.38;
 
   /* ---- Letterspacing ----------------------------------------------------- */
-  --ls-display:   -0.03em;   /* headline tracking: tight, but still breathing */
-  --ls-title:    -0.022em;
+  /* Falutin Ultra is drawn with NEGATIVE side bearings: at zero tracking an n
+     and an i already overlap by 0.031em, so the old -0.03em closed letters that
+     were touching to begin with. Adam found it hard to read, 31 Dec 2026. The
+     display face opens up, and opens more at the smaller sizes, where the
+     hairlines have less room. --ls-title is the text face and stays tight. */
+  --ls-display:   0.015em;   /* display face, 67pt and up                    */
+  --ls-headline:  0.025em;   /* display face, 54pt and down                  */
+  --ls-title:    -0.022em;   /* text face: subheads, statements              */
   --ls-body:       0.002em;
   --ls-meta:       0.16em;   /* small caps-ish metadata                      */
   --ls-folio:      0.1em;

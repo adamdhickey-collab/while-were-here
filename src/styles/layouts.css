@@ -76,7 +76,9 @@
   border-bottom: 0.6pt solid var(--ink);
 }
 .opener__head { grid-column: 1 / 12; }
-.opener__head .essay-title { max-width: 172mm; }
+/* Was 172mm. At the open tracking "Nobody Is Holding" needs more than that and
+   the title broke onto a third line. */
+.opener__head .essay-title { max-width: 190mm; }
 .opener__head .deck { margin-top: var(--sp-6); max-width: 126mm; }
 .opener__foot {
   grid-column: 1 / 13;

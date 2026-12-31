@@ -46,7 +46,6 @@
   text-transform: uppercase;
 }
 .cover__title span { display: block; }
-.cover__title span:nth-child(2) { letter-spacing: -0.018em; }
 
 .cover__author {
   align-self: end;
@@ -86,15 +85,15 @@
 /* THE DISPLAY FACE, not the hand and not the text face. Adam's call, 23 Aug
    2026: the script was the one thing on the board he did not want, so this line
    is now set in the same face as the essay titles and the cover itself. A
-   Didone at this size wants a little more leading than the text face did and no
-   negative tracking — the counters close up otherwise. `.hand` is gone from the
+   Didone at this size wants a little more leading than the text face did, and the
+   open tracking every small display line now carries. `.hand` is gone from the
    markup; the override that used to sit further down this file went with it. */
 .cover-back__line {
   align-self: center;
   font-family: var(--font-display);
   font-size: var(--t-title-xs);
   line-height: 1.24;
-  letter-spacing: 0;
+  letter-spacing: var(--ls-headline);
   margin: 0;
   max-width: 178mm;
   text-wrap: pretty;

@@ -71,11 +71,14 @@
    space where a normal one is about 0.25em, and "Look Again" set as "LookAgain".
    Every negative tracking value is compensated here, and the compensation moves
    with it — loosen the tracking and this comes down too, or the words drift
-   apart while the letters relax. */
-.cover__title, .titlespread__title, .display, .essay-title,
-.pull-quote, .statement, .closing__line {
+   apart while the letters relax. The display face is tracked open now, so it
+   carries no compensation at all; only the text-face titles below still do. */
+.cover__title, .titlespread__title, .display, .pull-quote {
   letter-spacing: var(--ls-display);
-  word-spacing: 0.05em;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+.essay-title, .statement, .closing__line, .dedication__line {
+  letter-spacing: var(--ls-headline);
   font-feature-settings: "kern" 1, "liga" 1;
 }
 .subhead, .diagram__title, .contents__part-title,
@@ -99,7 +102,7 @@
   font-family: var(--font-display);
   font-size: var(--t-title);
   line-height: 1.02;
-  letter-spacing: var(--ls-title);
+  letter-spacing: var(--ls-headline);
   margin: 0;
   text-wrap: balance;
   hanging-punctuation: first;
@@ -504,7 +507,7 @@
   font-family: var(--font-display);
   font-size: var(--t-statement);
   line-height: 1.16;
-  letter-spacing: -0.012em;
+  letter-spacing: var(--ls-headline);
   margin: 0;
   max-width: 132mm;
   text-wrap: balance;

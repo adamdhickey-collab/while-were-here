@@ -51,6 +51,7 @@
     "film:make": "./.venv/bin/python video/maple.py && node video/render.mjs && ./.venv/bin/python video/sound.py",
     "film": "node video/voice.mjs && npm run film:make",
     "film:take": "node video/voice.mjs --take dist/video/takes/pilot-2.mp3 && npm run film:make",
+    "film:book": "npm run film:make && for p in 1 2 3 4; do node video/render.mjs --part $p && ./.venv/bin/python video/score.py $p || exit 1; done && ./.venv/bin/python video/assemble.py",
     "film:voice": "node video/voice.mjs --elevenlabs && npm run film:make"
   },
   "devDependencies": {

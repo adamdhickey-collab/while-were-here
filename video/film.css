@@ -15,3 +15,9 @@ html, body { margin: 0 !important; padding: 0 !important; overflow: hidden; back
 .breath { background-size: 100% 100%; -webkit-mask: radial-gradient(ellipse 15% 9% at 55% 64.5%, #000 45%, transparent 100%); transform-origin: 55% 71%; }
 .ruler path { fill: none; stroke: var(--paper-pale); stroke-width: 3; stroke-linecap: round; }
 #contours path { fill: none; stroke: var(--ink); stroke-dasharray: 1; }
+
+/* The whole-book engine: plates that take the full frame. */
+.shot { position: absolute; inset: 0; overflow: hidden; background: var(--paper); }
+.shot--dark { background: var(--void); }
+.shot img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; }
+.shot canvas { position: absolute; inset: 0; }

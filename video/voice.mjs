@@ -20,10 +20,13 @@ const args = process.argv.slice(2);
 const opt = (n) => { const i = args.indexOf(`--${n}`); return i < 0 ? null : args[i + 1]; };
 const eleven = args.includes('--elevenlabs');
 const take = opt('take');
+const chapter = opt('part');                // --part 2 voices part 2 of the whole-book film
+const base = chapter ? `dist/video/ch${chapter}` : 'dist/video';
+const scriptFile = chapter ? `${base}/script.json` : 'video/script.json';
 const only = opt('only')?.split(',');
-const out = path.resolve('dist/video/voice');
+const out = path.resolve(`${base}/voice`);
 fs.mkdirSync(out, { recursive: true });
-const { lines } = JSON.parse(fs.readFileSync('video/script.json', 'utf8'));
+const { lines } = JSON.parse(fs.readFileSync(scriptFile, 'utf8'));
 const jsonFile = path.join(out, 'timing.json');
 const old = fs.existsSync(jsonFile) ? JSON.parse(fs.readFileSync(jsonFile, 'utf8')) : { lines: {} };
 const source = take ? 'recorded' : eleven ? 'elevenlabs' : 'temporary';
@@ -78,7 +81,20 @@ async function pickVoice(key) {
 
 const todo = lines.filter((l) => !only || only.includes(l.id));
 if (take) {
-  timing.lines = align(take, lines, out);
+  /* One recording, or one per piece of a part, with "a|b" where there are several
+     takes of a piece. Each line comes from the first take that reads it as printed. */
+  const pieces = take.split(',');
+  await Promise.all(pieces.map(async (alts, i) => {
+    let left = pieces.length > 1 ? lines.filter((l) => l.piece === i + 1) : lines; const all = left;
+    for (const f of alts.split('|')) {
+      if (!left.length) break;
+      const dir = path.join(out, path.basename(f, '.mp3')); fs.mkdirSync(dir, { recursive: true });
+      const r = await align(f, all, dir); const good = left.filter((l) => !r.misread.has(l.id));
+      for (const l of good) { timing.lines[l.id] = r.timing[l.id]; fs.copyFileSync(path.join(dir, `${l.id}.wav`), path.join(out, `${l.id}.wav`)); }
+      left = left.filter((l) => r.misread.has(l.id)); fs.rmSync(dir, { recursive: true });
+    }
+    if (left.length) throw new Error(`No take reads ${left.map((l) => l.id).join(', ')} as printed.`);
+  }));
 } else if (!eleven) {
   for (const l of todo) timing.lines[l.id] = temporary(l);
 } else {
@@ -103,11 +119,11 @@ fs.writeFileSync(jsonFile, JSON.stringify(timing, null, 1));
 let t = 0; const plan = [];
 for (const l of lines) {
   const v = timing.lines[l.id]; t += l.before;
-  plan.push({ id: l.id, text: l.text, start: t, end: t + v.dur, words: v.words.map((w) => t + w) });
+  plan.push({ id: l.id, page: l.page, kind: l.kind, text: l.text, start: t, end: t + v.dur, words: v.words.map((w) => t + w) });
   t += v.dur;
 }
-const total = t + JSON.parse(fs.readFileSync('video/script.json', 'utf8')).tail;
-fs.writeFileSync('dist/video/timeline.json', JSON.stringify({ source, total, lines: plan }, null, 1));
+const total = t + JSON.parse(fs.readFileSync(scriptFile, 'utf8')).tail;
+fs.writeFileSync(`${base}/timeline.json`, JSON.stringify({ source, total, lines: plan }, null, 1));
 
 /* Captions, two short rows at most, cut at word times. */
 const stamp = (s) => new Date(s * 1000).toISOString().slice(11, 23).replace('.', ',');
@@ -123,5 +139,5 @@ for (const l of plan) {
     }
   });
 }
-fs.writeFileSync('dist/video/captions.srt', srt.join('\n'));
+fs.writeFileSync(`${base}/captions.srt`, srt.join('\n'));
 console.log(`  ${source} voice · ${plan.length} lines · film runs ${Math.floor(total / 60)}:${String(Math.round(total % 60)).padStart(2, '0')}`);

@@ -1778,3 +1778,8 @@ person and no reason to give the book. Adam approved new words: the dog and the
 light first, then the objects the essays look at, then Fabiola's book, then who
 it is for. "Look closer. Stay curious. Be kind." is retired. Nothing in it
 depends on the title, which is still open.
+
+**Its first line changed the same day.** "The dog moved twice this afternoon and
+never woke" sounded, alone on a cover, as if the dog had died. Adam caught it. It
+is now "The dog follows the sun across the floor at about a meter an hour."
+Page 11 keeps the old line, where the next sentence says she is asleep.

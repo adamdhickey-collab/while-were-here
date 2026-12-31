@@ -1182,6 +1182,7 @@ const imageEssay = (spread, essay, ctx) => ({
               <ul class="sidebar__list">${spread.sidebar.lines.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>
             </aside>` : ''}
           ${spread.hand ? `<p class="hand">${esc(spread.hand)}</p>` : ''}
+          ${spread.marginNote ? `<div class="reading__note"><p class="margin-note">${spread.marginNote}</p></div>` : ''}
           <div class="image-essay__mark"><span class="dot"></span></div>
         </div>`,
     },

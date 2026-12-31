@@ -13,5 +13,5 @@ Mostly I wanted to know one thing. How much is going on in a familiar room, or
 on a walk I have taken a thousand times, that I have simply stopped being able
 to see?
 
-You can read this from the beginning. You can also open it anywhere, read four
+Read it in order the first time. After that you can open it anywhere, read four
 pages, and put it down. It was built to survive both.

@@ -252,8 +252,7 @@ spreads:
       image: privilege-08-vhs-shelf
       caption: A format that outlived its machines.
   - type: closing
-    line: One system continues to work while another becomes unnecessary.
-    coda: An old instruction, still legible beside a habit that no longer needs it.
+    line: The driver follows the phone and passes a field that the old road never reached.
     image: privilege-06-closing-cursor
     blocks: [close]
 ---
@@ -423,8 +422,4 @@ more easily than understood.
 The car reaches the next town without using the atlas. A phone has been giving
 directions from the cup holder, its voice arriving a few seconds before each
 turn. The paper map remains open anyway. Its route and the blue line agree for
-most of the distance. At one junction they divide. The driver follows the phone
-and passes a field that the old road never reached.
-
-Nothing dramatic marks the change. This is how it ends in memory too — not with
-a closing date.
+most of the distance. At one junction they divide.

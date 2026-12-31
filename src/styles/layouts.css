@@ -746,6 +746,9 @@
 .reading__band,
 .reading__inset,
 .contact-sheet { grid-row: 4; }
+/* The text page of an image + essay has two rows, not four: left on row 4 the
+   note opens empty rows under the text instead of sitting on the foot. */
+.image-essay--text .reading__note { grid-row: 2; }
 
 /* A taped card can hold a drawn figure or a small photograph. */
 .inset-card__plate { position: relative; width: 100%; aspect-ratio: 4 / 3; }
@@ -902,6 +905,8 @@
   line-height: 1.1;
   margin: 0;
   max-width: 152mm;
+  /* Part III's line left "reached." alone on a third line. */
+  text-wrap: balance;
 }
 .closing--words .closing__coda { grid-column: auto; margin-top: var(--sp-4); }
 .closing--plate .page__block { display: none; }

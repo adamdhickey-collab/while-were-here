@@ -104,8 +104,7 @@ spreads:
       image: survey-01-familiar-lake
       caption: The lake, surveyed as weather.
   - type: closing
-    line: Maybe the ordinary days were the important parts.
-    coda: We just didn’t know what they were worth yet.
+    line: But I know where the maple is, and some mornings I look up.
     image: ordinary-days-01j-quiet-close
     blocks: [close]
 ---
@@ -343,7 +342,4 @@ One more chance to hear somebody come through the door.
 One more afternoon when nothing happened.
 
 The world didn't change. Your attention did. I think about that most days now,
-usually badly, usually while checking something I do not need to check. But I
-know where the maple is, and some mornings I look up.
-
-Eleven years is a long time to walk under something beautiful.
+usually badly, usually while checking something I do not need to check.

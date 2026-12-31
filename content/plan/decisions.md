@@ -1684,3 +1684,33 @@ goes 0.86 → 0.92. The cover's private tracking on "We're" is deleted.
 **What it cost:** the essay-title measure goes 172 → 190 mm, or "Nobody Is
 Holding the Drawing" takes a third line. No pages. Subheads and statements are
 the text face and did not change.
+
+## Three essays stop one line sooner, and the book is read in order — 31 Dec 2026
+
+From an outside review of the book and its film, checked against the text before
+acting. Adam approved these five edits.
+
+**Closings.** Each essay finished and then finished again. The last concrete
+sentence is now the display line, printed once, with no coda under it:
+
+- Part I: "But I know where the maple is, and some mornings I look up." Cut:
+  "Eleven years is a long time to walk under something beautiful", "Maybe the
+  ordinary days were the important parts", "We just didn't know what they were
+  worth yet".
+- Part III: "The driver follows the phone and passes a field that the old road
+  never reached." Cut: "Nothing dramatic marks the change…", "One system
+  continues to work…", "An old instruction, still legible…".
+- Part IV: "While we are here, we answer when we can" was printed twice on the
+  page, and so was the pot. Each is there once, in the order it was written.
+  This replaces the 25 Oct decision to leave that repeat alone. No words are lost.
+
+**Opening note.** It said to open the book anywhere; the back cover says the
+essays are meant to be read in order. Now: in order the first time, anywhere
+after that.
+
+**The working-memory note** moves from the "Support, and Surrender" spread to the
+page that makes the claim, facing Figure 2. The image + essay text page could not
+carry a margin note before this.
+
+**The film still has the old words.** It was made from the book at e1ac9b8;
+`video/` narration and cues follow that text and need new takes to match.

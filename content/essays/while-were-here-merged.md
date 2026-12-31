@@ -90,7 +90,6 @@ spreads:
       caption: Resting, and not in charge of most of it.
   - type: closing
     line: While we are here, we answer when we can.
-    coda: The pot will boil while the dog wakes.
     blocks: [close]
   - type: facing-pair
     images:
@@ -299,4 +298,4 @@ incomplete. They occurred inside the available bracket and altered what followed
 by a small amount.
 
 The pot will boil while the dog wakes. Someone will call a name from the next
-room. While we are here, we answer when we can.
+room.

@@ -870,11 +870,9 @@ which weakens the argument the spread exists to make.
 - **Spread 42** inset: the stamped booklet reads as "a map on a surface". The
   review asks for a yellow arrow; `pilgrimage-02-yellow-arrow` exists but was
   deliberately retired 21 Aug and is generated, not a real marker. Not reverted.
-- **A concrete AI moment** for Part III — a convincing answer caught being
-  wrong, and what was trusted after. Only Adam has the real one; not invented.
-- **A personal moment in Part II** (thinking with a drawing, tool, person,
-  room). Conflicts with the Parts II–III third-person rule in the 23 Oct
-  decision — Adam's call which wins.
+- **A concrete AI moment** for Part III — done 31 Dec 2026: the Ottawa sun.
+- **A personal moment in Part II** — done 31 Dec 2026: *Misery Is…*. Adam's
+  call: the first person comes back.
 - **Año Viejo caption** (sp. 50): the review wants a larger explanation. The
   here-10 record says its caption "is two timestamps and needs to be nothing
   else". Left as decided; the verso caption already explains the custom.

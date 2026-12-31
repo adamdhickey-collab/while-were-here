@@ -258,6 +258,11 @@ single person could have produced or retained. The intelligence belongs to the
 living reader, but the materials arrive from outside. Thinking is inheritance put
 back into motion.
 
+As a child I made a book called *Misery Is…*, in pencil and crayon, with two
+staples for a spine. One page says, "Misery is when your mom embarrass younn front
+of your friends." I still have it, in a plastic sleeve. I had forgotten the
+feeling. The page had not.
+
 <!-- block: s6b -->
 
 Knowledge kept outside the head is powerful, and vulnerable for the same reason. A notebook can be

@@ -450,6 +450,6 @@ TWO AUTOMATED MEASUREMENTS PRODUCED FALSE LEADS on the way, and both were settle
 
 CORRECTED IN THE ARTWORK 29 Aug 2026. scripts/resurvey.py inpainted the wrong glyphs out and transplanted the right digits from elsewhere on the same plate — 24 cells in 14 regions, 0.09 percent of the image; nothing drawn moved. The plate now prints the numbers this claim states, and the specimen card reads ORIENTATION: 217 and DATE: 01/ 10 — the card's date was a seventh wrong value the solve note did not list. The claim above was rewritten from the Ottawa numbers to the printed ones and the status from disputed to verified, which puts the NOAA citation on the printed sources page for the first time: the book now makes this claim, so the book now cites it.
 
-*Used in ordinary-days-01a-dog-afternoon-light — printed inside the image, not in body copy.*
+*Used in ordinary-days-01a-dog-afternoon-light — printed inside the image, not in body copy; essays/the-strange-privilege.md — s6a.*
 
 

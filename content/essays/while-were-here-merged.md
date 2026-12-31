@@ -161,6 +161,11 @@ calculation is performed without asking permission, and a person crosses the
 ground while thinking about something else entirely. It is an astonishing
 biological achievement, and almost nobody experiences it as one.
 
+On a Sunday in October 2018 I walked the dog through yellow leaves. The camera
+says 2:58. At 3:11 she was in floodwater. At 3:34 she was at the water's edge
+again. It kept the minutes. It did not keep what I was thinking about, and
+neither did I.
+
 <!-- block: s2b -->
 
 Pilgrimage is also built by strangers. Historic routes required wells, bridges,

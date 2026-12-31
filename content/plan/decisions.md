@@ -1714,3 +1714,21 @@ carry a margin note before this.
 
 **The film still has the old words.** It was made from the book at e1ac9b8;
 `video/` narration and cues follow that text and need new takes to match.
+
+## The author comes back into Parts II, III and IV — 31 Dec 2026
+
+The first person appeared 34 times in Part I, twice in Part II, and never in the
+prose of Parts III and IV. Adam approved four passages and confirmed they are
+true. **This ends the third-person rule for Parts II–III** (22 Oct 2026).
+
+- **Part III, the wrong sun** (p. 72) replaces the anonymous paragraph on a
+  screen. Every figure is from the `opening-plate-solar-geometry` record.
+  **The opening plate must now stay a generated one**: the passage says so.
+- **Part II, *Misery Is…*** (p. 48), facing its photograph on p. 49.
+- **Part IV, the walk of 21 Oct 2018** (p. 82). Times are the album's "Taken"
+  fields for walk-01, walk-03 and ordinary-days-01j.
+- **Part I, p. 25.** "Even time comes back" argued with the last essay. Now:
+  "Tomorrow, with luck, brings another morning. It does not bring this one."
+
+The first line of p. 73 names its comparison, because the paragraph it used to
+point back to is gone.

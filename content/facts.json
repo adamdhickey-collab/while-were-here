@@ -554,7 +554,8 @@
       "claim": "The opening plate of Most of Life Is a Tuesday prints a solar survey over a photograph of a dog asleep in afternoon light: LAT 44.9778 N, LON 93.2650 W, DATE 01/10, TIME 15:00, ALTITUDE 35.0 degrees, AZIMUTH 216.8 degrees — Minneapolis, mid-afternoon, the first of October.",
       "status": "verified",
       "usedIn": [
-        "ordinary-days-01a-dog-afternoon-light — printed inside the image, not in body copy"
+        "ordinary-days-01a-dog-afternoon-light — printed inside the image, not in body copy",
+        "essays/the-strange-privilege.md — s6a"
       ],
       "source": {
         "authors": "NOAA Global Monitoring Laboratory",

@@ -294,9 +294,8 @@ argued that a life is made of whatever a person consents to notice. He meant it
 as psychology. It reads now as an inventory.
 
 Attention is the only genuinely nonrenewable thing you have. Money comes back.
-Energy comes back. Even time comes back, in the sense that tomorrow arrives
-whether or not you have earned it. Attention does not work that way. Every minute
-of it is spent in the moment it is spent, and the sum of those minutes is not a
+Energy comes back. Tomorrow, with luck, brings another morning. It does not bring
+this one. Every minute of attention is spent in the moment it is spent, and the sum of those minutes is not a
 metaphor for your life. It is your life, in the most literal accounting
 available.
 

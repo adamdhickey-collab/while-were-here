@@ -399,15 +399,21 @@ natural, because they will be old.
 
 <!-- block: s6a -->
 
-The paragraph on the screen is selected and revised. A specific noun replaces a
-vague one. The unsupported claim is removed. One sentence remains exactly as the
-machine produced it, because it does the work cleanly. The final page contains no
-reliable way to separate the origins.
+I asked a machine to draw the sunlight on the first page of this book, with real
+angles and real units. It gave me a sleeping dog, a bare floor, and a survey in
+fine green type. The dog was not my dog. The coordinates were for Ottawa, where
+nothing in this book happens. The sun stood at sixty-one degrees, too high to
+throw a patch of light that long. I had looked at it many times and seen only how
+exact it was.
+
+The drawing itself was right. A sun at thirty-five degrees makes that shape, and
+Minneapolis has one at three o'clock on the first of October. I kept the picture
+and changed the numbers.
 
 <!-- block: s6b -->
 
-And this comparison will fade, the same way the memory of the before-time is
-fading. Objects can be
+The comparison between the old way and the new will fade, the same way the memory
+of the before-time is fading. Objects can be
 preserved, but the expectation around them is harder to display. A rotary
 telephone in a museum does not reproduce the experience of waiting beside it. A
 paper map does not restore a world in which nobody in the car could see the road
